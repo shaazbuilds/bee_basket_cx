@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "554632142400",
+    "project_id": "bee-basket",
+    "storage_bucket": "bee-basket.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:554632142400:android:abf5e1f903bced7eb889a5",
+        "android_client_info": {
+          "package_name": "com.shaazbuilds.bee_basket_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4oDS_x9WGcVW71DqFaaGysQHaqHgx-QY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:554632142400:android:cffb37dbefdc3d0cb889a5",
+        "android_client_info": {
+          "package_name": "com.shaazbuilds.bee_basket_cx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4oDS_x9WGcVW71DqFaaGysQHaqHgx-QY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
