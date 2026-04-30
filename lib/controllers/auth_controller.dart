@@ -15,8 +15,8 @@ class AuthController extends GetxController {
     try {
       bool loggedIn = await authService.signin(email, password);
       if (loggedIn) {
-        await NotificationService.init(); // ← add
         Get.offAllNamed('/home');
+        await NotificationService.init(); // ← add
       }
     } on AuthApiException catch (e) {
       Get.snackbar('Sorry!', e.message);
@@ -32,8 +32,8 @@ class AuthController extends GetxController {
     try {
       bool loggedIn = await authService.signup(email, password);
       if (loggedIn) {
-        await NotificationService.init(); // ← add
         Get.offAllNamed('/home');
+        await NotificationService.init(); // ← add
       }
     } on AuthApiException catch (e) {
       Get.snackbar('Sorry!', e.message);
@@ -44,13 +44,14 @@ class AuthController extends GetxController {
     }
   }
 
+  // auth_controller.dart
   void signinWithGoogle() async {
     loading.value = true;
     try {
       bool loggedIn = await authService.signinWithGoogle();
       if (loggedIn) {
-        await NotificationService.init(); // ← add
-        Get.offAllNamed('/home');
+        Get.offAllNamed('/home'); // ✅ navigate first
+        await NotificationService.init(); // ✅ then ask permission
       }
     } on AuthApiException catch (e) {
       Get.snackbar('Sorry!', e.message);

@@ -17,12 +17,6 @@ class AuthService extends GetxService {
     supabaseClient.auth.onAuthStateChange.listen((event) {
       currentUser = event.session?.user;
 
-      // ← add: if session restored on app reopen, re-init notifications
-      if (event.event == AuthChangeEvent.signedIn &&
-          event.session?.user != null) {
-        NotificationService.init();
-      }
-
       // ← add: if signed out, delete token
       if (event.event == AuthChangeEvent.signedOut) {
         NotificationService.deleteToken();
